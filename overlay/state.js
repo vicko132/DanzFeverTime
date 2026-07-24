@@ -1,0 +1,1 @@
+window.DanzFeverState = {"schemaVersion":2,"instanceId":"initial","active":false,"missionText":"","durationMilliseconds":0,"framePath":"assets/frames/default-frame.png","backgroundPath":"assets/backgrounds/default-background.png","soundPath":"assets/sounds/default-fever.wav","soundVolume":0.75};
