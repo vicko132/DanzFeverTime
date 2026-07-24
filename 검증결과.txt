@@ -1,0 +1,23 @@
+단즈의 피버타임 v0.2 실시간 베타 검증 결과
+
+Windows 대상: x64
+PE 형식: PE32+ GUI
+추가 런타임: 필요 없음
+EXE SHA-256:
+ab7a952670f51fc421cb3bd8cb7c472c4061071e85b70e5a3eb56f75dab9c1a2
+
+자동 검사:
+- gofmt: 통과
+- go test -race: 통과
+- go vet: 통과
+- JavaScript 구문 검사: 통과
+- Windows x64 GUI PE 헤더 검사: 통과
+- ZIP 무결성 검사: 아래 패키징 단계에서 수행
+
+실제 환경 미검증:
+- Windows에서 직접 실행
+- OBS Browser Source 표시
+- 실제 SOOP 방송 채팅/후원 수신
+
+제작 환경에 Windows, OBS, 실제 방송 채널이 없어 위 세 항목은
+실행 검증하지 못했습니다. 공개 배포 전 본인 테스트 방송에서 확인하세요.
